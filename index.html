@@ -1,0 +1,621 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Grupo YAPA | Frutos secos, especias y menestras al por mayor</title><meta name="description" content="Grupo YAPA, distribuidora peruana de frutos secos, especias, condimentos, menestras y maíces. Arma tu cotización y envíala por WhatsApp."><link rel="icon" type="image/png" href="img/logo-yapa.png"><meta property="og:title" content="Grupo YAPA - El toque adicional"><meta property="og:description" content="Catálogo de frutos secos, especias, condimentos, menestras y maíces. Cotiza por WhatsApp."><meta property="og:image" content="img/hero-banner.webp"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Poppins:wght@400;500;600&display=swap">
+<style>
+/* Layout: sticky header, hero with celeste pennant panel, filterable product grid, 3-step quote guide, contact band */
+:root{
+  --navy:#0B1F3A;
+  --sky:#a2ced7;
+  --bg:#F3F8F9;
+  --surface:#FFFFFF;
+  --fg:#0B1F3A;
+  --muted:#46596E;
+  --line:#D3E2E7;
+  --sky-soft:#DDEEF2;
+  --photo:#E8F3F5;
+  --wa:#0F7A3E;
+  --wa-hover:#0B6431;
+  --on-wa:#FFFFFF;
+  --primary:#0B1F3A;
+  --primary-hover:#17335C;
+  --on-primary:#FFFFFF;
+  --focus:#0B1F3A;
+  --logo-filter:none;
+  --font-display:'Archivo','Arial Black',system-ui,sans-serif;
+  --font-body:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --hh:64px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#08172B;--surface:#0F2A4A;--fg:#EAF4F7;--muted:#A9BFCB;--line:#1F3D60;--sky-soft:#123456;
+    --photo:#E8F3F5;--primary:#a2ced7;--primary-hover:#c3e0e6;--on-primary:#0B1F3A;--focus:#a2ced7;--logo-filter:brightness(0) invert(1);
+    --wa:#17924B;--wa-hover:#1BA555;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#08172B;--surface:#0F2A4A;--fg:#EAF4F7;--muted:#A9BFCB;--line:#1F3D60;--sky-soft:#123456;
+  --photo:#E8F3F5;--primary:#a2ced7;--primary-hover:#c3e0e6;--on-primary:#0B1F3A;--focus:#a2ced7;--logo-filter:brightness(0) invert(1);
+  --wa:#17924B;--wa-hover:#1BA555;color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 64px)}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:16px;line-height:1.55;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0;margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.wrap{max-width:1180px;margin-inline:auto}
+h1,h2,h3{font-family:var(--font-display);text-wrap:balance;margin:0;line-height:1.08;letter-spacing:-.01em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:8px}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:3px solid var(--sky);
+  margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.top .wrap{height:var(--hh);display:flex;align-items:center;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:42px;width:auto;filter:var(--logo-filter)}
+.brand span{font-family:var(--font-display);font-weight:800;font-size:17px;letter-spacing:.02em;white-space:nowrap}
+.nav{margin-left:auto;display:flex;align-items:center;gap:6px}
+.nav a.link{padding:8px 12px;text-decoration:none;font-weight:500;font-size:14px;border-radius:10px;color:var(--muted)}
+.nav a.link:hover{color:var(--fg);background:var(--sky-soft)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;font:600 15px/1 var(--font-body);
+  padding:13px 18px;text-decoration:none;border:2px solid transparent;cursor:pointer;min-height:46px}
+.btn-wa{background:var(--wa);color:var(--on-wa)}
+.btn-wa:hover{background:var(--wa-hover)}
+.btn-line{border-color:var(--primary);color:var(--fg);background:transparent}
+.btn-line:hover{background:var(--sky-soft)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-sm{padding:10px 14px;min-height:42px;font-size:14px}
+
+/* brand buttons */
+.btn-primary{background:var(--primary);color:var(--on-primary)}
+.btn-primary:hover{background:var(--primary-hover)}
+.btn-sky{background:var(--sky);color:#0B1F3A}
+.btn-sky:hover{background:#bfe0e7}
+.btn-ghost{background:transparent;color:var(--muted);padding-inline:10px}
+.btn-ghost:hover{color:var(--fg);background:var(--sky-soft)}
+.badge{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:999px;font:700 12px/1 var(--font-body)}
+.btn-primary .badge{background:var(--on-primary);color:var(--primary)}
+.card:hover{border-color:var(--sky)}
+.act{min-height:42px}
+.qrow{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:6px;margin-bottom:8px}
+.qrow input,.qrow select{width:100%;min-width:0;min-height:42px;font:600 14px var(--font-body);color:var(--fg);background:var(--surface);border:2px solid var(--line);border-radius:10px;padding:0 8px;text-align:center}
+.qrow select{text-align:left;font-weight:500}
+.qrow input:focus,.qrow select:focus{border-color:var(--focus);outline:none}
+.qrow.in input,.qrow.in select{border-color:var(--sky)}
+.act .btn{width:100%}
+.stepper{display:grid;grid-template-columns:42px 1fr 42px;align-items:stretch;border:2px solid var(--primary);border-radius:12px;min-height:42px;overflow:hidden}
+.stepper button{border:0;background:var(--primary);color:var(--on-primary);font:700 20px/1 var(--font-body);cursor:pointer}
+.stepper button:hover{background:var(--primary-hover)}
+.stepper span{display:grid;place-items:center;font:600 14px var(--font-body);color:var(--fg);padding-inline:4px;text-align:center}
+/* cart drawer */
+.scrim{position:fixed;inset:0;background:rgba(8,23,43,.55);z-index:40}
+.drawer{position:fixed;z-index:41;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--bg);color:var(--fg);display:flex;flex-direction:column;box-shadow:-12px 0 40px rgba(0,0,0,.3);padding-top:env(safe-area-inset-top,0px)}
+.drawer .dh{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px max(16px,env(safe-area-inset-right,0px)) 12px 20px;border-bottom:3px solid var(--sky)}
+.drawer .dh h2{font-size:22px;font-weight:800}
+.x{width:44px;height:44px;border-radius:12px;border:2px solid var(--line);background:var(--surface);color:var(--fg);font-size:22px;line-height:1;cursor:pointer}
+.drawer .db{flex:1;overflow-y:auto;padding:6px max(16px,env(safe-area-inset-right,0px)) 14px 20px}
+.drawer .df{border-top:1px solid var(--line);padding:14px max(16px,env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px)) 20px;display:flex;flex-direction:column;gap:10px;background:var(--surface)}
+.line{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.line .th{grid-row:span 2;width:52px;height:52px;border-radius:12px;background:var(--photo);padding:4px}
+.line .th img{width:100%;height:100%;object-fit:contain;display:block}
+.line .nm{font:600 15px/1.3 var(--font-body);overflow-wrap:anywhere}
+.line .ctl{grid-column:2 / 4;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.rm{border:0;background:transparent;color:var(--muted);font:500 13px var(--font-body);text-decoration:underline;cursor:pointer;min-height:36px;padding:0 4px}
+.rm:hover{color:var(--fg)}
+.qty{display:inline-grid;grid-template-columns:38px 64px 38px;border:2px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.qty button{border:0;background:var(--sky-soft);color:var(--fg);font:700 18px var(--font-body);cursor:pointer;min-height:40px}
+.qty input{width:100%;min-width:0;border:0;text-align:center;font:600 15px var(--font-body);color:var(--fg);background:var(--surface)}
+.unit{font:500 14px var(--font-body);color:var(--fg);background:var(--surface);border:2px solid var(--line);border-radius:10px;padding:0 10px;min-height:44px}
+.field{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}
+.field input,.field textarea{font:500 15px var(--font-body);color:var(--fg);background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:10px 12px;resize:vertical;width:100%}
+.field input:focus,.field textarea:focus,.unit:focus,.qty input:focus{border-color:var(--focus);outline:none}
+.hint{margin:0;font-size:13px;color:var(--muted)}
+.row2{display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap}
+.sum{font-size:15px}
+.emptycart{text-align:center;padding:48px 8px;color:var(--muted)}
+.emptycart .btn{margin-top:12px}
+/* banner */
+.banner{margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)))}
+.banner img{display:block;width:100%;height:auto;aspect-ratio:2000/833;object-fit:cover;object-position:52% 50%}
+@media (max-width:700px){.banner img{aspect-ratio:1/1}}
+/* hero */
+.hero{padding-block:clamp(28px,5vw,64px);display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(34px,5.6vw,62px);font-weight:800}
+.hero p.lead{font-size:clamp(16px,1.6vw,19px);color:var(--muted);max-width:46ch;margin:0 0 24px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:28px 0 0;padding:0;list-style:none;font-size:14px;color:var(--muted)}
+.facts b{color:var(--fg);font-weight:600}
+
+
+.eyebrow{display:inline-block;font:600 13px/1 var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:#0B1F3A;background:var(--sky);padding:9px 14px;border-radius:999px;margin-bottom:20px}
+/* catalog */
+.cat-head{padding-top:clamp(28px,4vw,48px)}
+.cat-head h2{font-size:clamp(28px,4vw,42px);font-weight:800}
+.cat-head p{color:var(--muted);margin:10px 0 0;max-width:60ch}
+.tools{position:sticky;top:calc(env(safe-area-inset-top,0px) + var(--hh));z-index:15;background:var(--bg);margin-top:20px;padding-block:12px;
+  margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line)}
+.tools .wrap{display:flex;flex-direction:column;gap:12px}
+.search{position:relative}
+.search input{width:100%;font:500 16px var(--font-body);color:var(--fg);background:var(--surface);border:2px solid var(--line);border-radius:12px;padding:13px 14px 13px 44px;min-height:48px}
+.search input::placeholder{color:var(--muted)}
+.search input:focus{border-color:var(--focus);outline:none}
+.search svg{position:absolute;left:14px;top:50%;translate:0 -50%;width:20px;height:20px;color:var(--muted);pointer-events:none}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin}
+.chip{flex:none;font:500 14px var(--font-body);color:var(--fg);background:var(--surface);border:2px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:40px}
+.chip:hover{border-color:var(--primary)}
+.chip[aria-pressed="true"]{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
+.chip small{opacity:.75;margin-left:4px;font-size:12px}
+section.group{padding-top:34px}
+section.group h3{font-size:clamp(22px,2.6vw,28px);font-weight:800;display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+section.group h3 span{font:500 14px var(--font-body);color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,168px),1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card .ph{background:var(--photo);aspect-ratio:1;display:grid;place-items:center;padding:10px}
+.card .ph img{width:100%;height:100%;object-fit:contain}
+.card .bd{padding:12px 12px 14px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h4{margin:0;font:600 15px/1.3 var(--font-body);flex:1;overflow-wrap:anywhere}
+.card .btn{width:100%}
+.empty{padding:40px 0;text-align:center;color:var(--muted)}
+.empty .btn{margin-top:14px}
+
+/* steps */
+.steps{margin-top:clamp(44px,7vw,84px);background:var(--sky-soft);border-radius:22px;padding:clamp(22px,4vw,44px)}
+.steps h2{font-size:clamp(26px,3.4vw,38px);font-weight:800;margin-bottom:22px}
+.steps-lead{max-width:62ch;margin:-8px 0 22px;color:var(--fg);font-size:17px}
+.steps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px;counter-reset:s}
+.pill{display:inline-flex;align-items:center;gap:5px;background:var(--primary);color:var(--on-primary)!important;border-radius:999px;padding:1px 10px;font-weight:600;font-size:14px;vertical-align:1px}
+.pill .ic{width:15px;height:15px}
+.steps li span b{color:var(--fg)}
+.qh{display:block;color:#B3261E;font:500 12.5px/1.3 var(--font-body);margin:-2px 0 6px}
+@media(prefers-color-scheme:dark){.qh{color:#FF9A92}}
+:root[data-theme=dark] .qh{color:#FF9A92}
+:root[data-theme=light] .qh{color:#B3261E}
+.steps li{counter-increment:s;display:flex;flex-direction:column;gap:6px;min-width:0}
+.steps li::before{content:counter(s);font:800 22px var(--font-display);width:44px;height:44px;border-radius:50%;background:var(--primary);color:var(--on-primary);display:grid;place-items:center;margin-bottom:6px}
+.steps li b{font-weight:600}
+.steps li span{color:var(--muted);font-size:15px}
+
+/* about */
+.about{margin-top:clamp(44px,7vw,84px);display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,56px);align-items:start}
+.about h2{font-size:clamp(28px,4vw,42px);font-weight:800;margin-bottom:18px}
+.about p{margin:0 0 14px;color:var(--muted);max-width:56ch;font-size:17px}
+.about strong{color:var(--fg);font-weight:600}
+.mv{display:grid;gap:14px}
+.mv article{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.mv h3{font-size:22px;font-weight:800;margin-bottom:8px}
+.mv p{margin:0;font-size:16px}
+/* contact */
+.contact{margin-block:clamp(44px,7vw,84px);background:var(--navy);color:#EAF4F7;border-radius:22px;padding:clamp(24px,4.5vw,52px);display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+.contact h2{font-size:clamp(26px,3.6vw,40px);font-weight:800;color:#fff}
+.contact p{color:#BFD3DC;margin:12px 0 0;max-width:48ch}
+.num{display:flex;flex-direction:column;gap:12px}
+.num .n{font:800 clamp(30px,4vw,44px)/1 var(--font-display);color:var(--sky);letter-spacing:.01em;user-select:all}
+.num .lab{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#BFD3DC}
+.num .row{display:flex;flex-wrap:wrap;gap:10px}
+.contact .btn-line{border-color:var(--sky);color:#fff}
+.contact .btn-line:hover{background:rgba(162,206,215,.16)}
+footer{border-top:1px solid var(--line);padding-block:24px 96px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:25;
+  box-shadow:0 6px 20px rgba(0,0,0,.28);border-radius:999px;padding:14px 18px}
+
+@media (min-width:861px){.fab{display:none}}
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr}
+  .steps ol{grid-template-columns:1fr}
+  .contact{grid-template-columns:1fr}
+  .about{grid-template-columns:1fr}
+  .nav a.link{display:none}
+}
+@media (max-width:420px){
+  .brand span{font-size:15px}
+  .top .btn-sm span.t{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Grupo YAPA, inicio">
+      <img src="img/logo-yapa.png" alt="" width="42" height="39">
+      <span>GRUPO YAPA</span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a class="link" href="#catalogo">Catálogo</a>
+      <a class="link" href="#como-cotizar">Cómo cotizar</a>
+      <a class="link" href="#nosotros">Quiénes somos</a>
+      <a class="link" href="#contacto">Contacto</a>
+      <button class="btn btn-primary btn-sm" id="cartBtn" type="button" aria-label="Abrir carrito de cotización">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L20 8H6"/></svg>
+        <span class="t">Carrito</span><span class="badge" hidden>0</span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<div class="banner"><img src="img/hero-banner.webp" alt="Grupo YAPA, el toque adicional: volcán nevado sobre la ciudad" width="2000" height="833" fetchpriority="high"></div>
+
+<main id="inicio" class="wrap">
+  <section class="hero">
+    <div>
+      <h1>Frutos secos, especias y granos al por mayor y menor</h1>
+    </div>
+    <div>
+      <p class="lead">Arma tu carrito con los productos que necesitas y recibe tu cotización por WhatsApp.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#catalogo">Armar mi cotización</a>
+        <a class="btn btn-line" href="#" data-wa="Hola YAPA, quisiera hacer una consulta." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      </div>
+      <ul class="facts">
+        <li><b id="count">136</b> productos</li>
+        <li><b>6</b> categorías</li>
+        <li>Mayoristas y minoristas</li>
+      </ul>
+    </div>
+    
+  </section>
+
+  <section id="catalogo" class="cat-head">
+    <h2>Catálogo de productos</h2>
+    <p>Las imágenes son referenciales. En cada producto escribe la cantidad, elige la medida y pulsa <b>Agregar</b>. Luego abre tu carrito (botón de arriba a la derecha) y envíanos toda la lista en un solo mensaje.</p>
+  </section>
+  <div class="tools">
+    <div class="wrap">
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.500-3.500"/></svg>
+        <label class="sr" for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Buscar producto</label>
+        <input id="q" type="search" placeholder="Buscar producto, por ejemplo quinua" autocomplete="off">
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Categorías"></div>
+    </div>
+  </div>
+  <div id="list" aria-live="polite"></div>
+
+  <section id="como-cotizar" class="steps">
+    <h2>Cómo cotizar</h2>
+    <p class="steps-lead">Es muy fácil: eliges tus productos, los juntas en un <b>carrito</b> y nos envías la lista por WhatsApp. No necesitas crear cuenta ni pagar nada.</p>
+    <ol>
+      <li><b>Busca tus productos</b><span>Recorre el catálogo o escribe el nombre en el buscador (por ejemplo, “quinua”).</span></li>
+      <li><b>Escribe cuánto necesitas</b><span>En cada producto pon la cantidad, elige la medida (Sacos, Cajas, Kg o Gramos) y pulsa <b>Agregar</b>. Repite con todos los que quieras.</span></li>
+      <li><b>Abre tu carrito</b><span>Pulsa el botón <span class="pill"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L20 8H6"/></svg>Carrito</span> de arriba a la derecha. Ahí ves tu lista, puedes corregir cantidades, quitar productos y escribir tu nombre.</span></li>
+      <li><b>Envía tu lista</b><span>Pulsa <b>Enviar cotización por WhatsApp</b>. Se abre WhatsApp con tu pedido ya escrito: solo toca enviar.</span></li>
+      <li><b>Recibe tu cotización</b><span>Te respondemos por el mismo chat con los precios de tu pedido. La cotización es válida por 24 horas.</span></li>
+    </ol>
+  </section>
+
+  <section id="nosotros" class="about">
+    <div class="about-main">
+      <h2>Quiénes somos</h2>
+      <p>Somos Grupo Yapa, una empresa peruana dedicada a la distribución mayorista de alimentos básicos: frutos secos, especias, condimentos y granos.</p>
+      <p>Nuestro nombre nace de una tradición muy nuestra: la yapa, ese pequeño extra que se da como gesto de aprecio en cada compra. Para nosotros no es solo una costumbre, es la forma en que entendemos el negocio: <strong>cada relación comercial merece un valor adicional.</strong></p>
+    </div>
+    <div class="mv">
+      <article>
+        <h3>Misión</h3>
+        <p>Llevar alimentos básicos de calidad a negocios y familias, con precios accesibles y un trato confiable. Y en cada compra, dar nuestra yapa: un valor adicional.</p>
+      </article>
+      <article>
+        <h3>Visión</h3>
+        <p>Ser el proveedor mayorista que los clientes de nuestra zona eligen siempre, y crecer hasta ser un grupo empresarial peruano con presencia nacional.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="contacto" class="contact">
+    <div>
+      <h2>¿No encuentras lo que buscas?</h2>
+      <p>Escríbenos o llámanos y lo consultamos. Atendemos pedidos de mayoristas y minoristas.</p>
+    </div>
+    <div class="num">
+      <span class="lab">WhatsApp y llamadas</span>
+      <span class="n" id="phone">960 127 666</span>
+      <div class="row">
+        <a class="btn btn-sky" href="#" data-wa="Hola YAPA, quisiera hacer una consulta." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        <button class="btn btn-line" id="copy" type="button">Copiar número</button>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <span>© 2026 Grupo YAPA · El toque adicional</span>
+    <span>Imágenes referenciales</span>
+  </footer>
+</main>
+
+<button class="btn btn-primary fab" id="cartFab" type="button" aria-label="Abrir carrito de cotización">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L20 8H6"/></svg>
+  Carrito<span class="badge" hidden>0</span>
+</button>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+  <div class="dh"><h2 id="cartTitle">Carrito de cotización</h2><button class="x" id="cartClose" type="button" aria-label="Cerrar carrito">×</button></div>
+  <div class="db" id="cartBody"></div>
+  <div class="df" id="cartFoot" hidden>
+    <div class="sum"><b id="sum"></b></div>
+    <label class="field" for="cName">Tu nombre o negocio (opcional)<input id="cName" type="text" maxlength="60" autocomplete="name"></label>
+    <label class="field" for="cNote">Comentarios (opcional)<textarea id="cNote" rows="2" maxlength="300"></textarea></label>
+    <a class="btn btn-wa" id="sendWa" href="#" target="_blank" rel="noopener">Enviar cotización por WhatsApp</a>
+    <p class="hint" id="longHint" hidden>Tu lista es larga. Si WhatsApp no la abre completa, usa Copiar lista y pégala en el chat.</p>
+    <div class="row2"><button class="btn btn-line btn-sm" id="cCopy" type="button">Copiar lista</button><button class="btn btn-ghost btn-sm" id="cClear" type="button">Vaciar carrito</button></div>
+    <p class="hint">Te responderemos con los precios por el mismo chat de WhatsApp.</p>
+  </div>
+</aside>
+
+<script>
+(function(){
+  var PHONE='51960127666';
+  var CATS=[
+    {id:'frutos',t:'Frutos secos'},
+    {id:'especias',t:'Especias'},
+    {id:'condimentos',t:'Condimentos molidos'},
+    {id:'otros',t:'Otros productos'},
+    {id:'menestras',t:'Menestras'},
+    {id:'maices',t:'Maíces'}
+  ];
+  var DATA=[{"n":"Almendra","c":"frutos","i":"img/almendra.webp"},{"n":"Pistacho","c":"frutos","i":"img/pistacho.webp"},{"n":"Pecana","c":"frutos","i":"img/pecana.webp"},{"n":"Pecana con cáscara","c":"frutos","i":"img/pecana-con-cascara.webp"},{"n":"Nuez","c":"frutos","i":"img/nuez.webp"},{"n":"Nuez con cáscara","c":"frutos","i":"img/nuez-con-cascara.webp"},{"n":"Cajú tostado","c":"frutos","i":"img/caju-tostado.webp"},{"n":"Cajú crudo","c":"frutos","i":"img/caju-crudo.webp"},{"n":"Castaña","c":"frutos","i":"img/castana.webp"},{"n":"Castaña partida","c":"frutos","i":"img/castana-partida.webp"},{"n":"Ajonjolí blanco","c":"frutos","i":"img/ajonjoli-blanco.webp"},{"n":"Ajonjolí negro","c":"frutos","i":"img/ajonjoli-negro.webp"},{"n":"Chía","c":"frutos","i":"img/chia.webp"},{"n":"Alpiste","c":"frutos","i":"img/alpiste.webp"},{"n":"Nuez moscada","c":"frutos","i":"img/nuez-moscada.webp"},{"n":"Nuez de macadamia","c":"frutos","i":"img/nuez-de-macadamia.webp"},{"n":"Linaza cusqueña","c":"frutos","i":"img/linaza-cusquena.webp"},{"n":"Linaza importada","c":"frutos","i":"img/linaza-importada.webp"},{"n":"Grageas","c":"frutos","i":"img/grageas.webp"},{"n":"Chancaca","c":"frutos","i":"img/chancaca.webp"},{"n":"Semilla calabaza","c":"frutos","i":"img/semilla-calabaza.webp"},{"n":"Semilla girasol","c":"frutos","i":"img/semilla-girasol.webp"},{"n":"Cacao crudo","c":"frutos","i":"img/cacao-crudo.webp"},{"n":"Café crudo","c":"frutos","i":"img/cafe-crudo.webp"},{"n":"Maní tostado con cáscara","c":"frutos","i":"img/mani-tostado-con-cascara.webp"},{"n":"Maní tostado pelado","c":"frutos","i":"img/mani-tostado-pelado.webp"},{"n":"Pasa nacional","c":"frutos","i":"img/pasa-nacional.webp"},{"n":"Pasa importada","c":"frutos","i":"img/pasa-importada.webp"},{"n":"Pasa mosquita","c":"frutos","i":"img/pasa-mosquita.webp"},{"n":"Pasa rubia","c":"frutos","i":"img/pasa-rubia.webp"},{"n":"Arándano deshidratado","c":"frutos","i":"img/arandano-deshidratado.webp"},{"n":"Ciruela / guindón","c":"frutos","i":"img/ciruela-guindon.webp"},{"n":"Dátiles","c":"frutos","i":"img/datiles.webp"},{"n":"Huesillo","c":"frutos","i":"img/huesillo.webp"},{"n":"Damasco","c":"frutos","i":"img/damasco.webp"},{"n":"Fresa deshidratada","c":"frutos","i":"img/fresa-deshidratada.webp"},{"n":"Kiwi deshidratado","c":"frutos","i":"img/kiwi-deshidratado.webp"},{"n":"Piña deshidratada","c":"frutos","i":"img/pina-deshidratada.webp"},{"n":"Naranja deshidratada","c":"frutos","i":"img/naranja-deshidratada.webp"},{"n":"Orejones","c":"frutos","i":"img/orejones.webp"},{"n":"Anís","c":"especias","i":"img/anis.webp"},{"n":"Anís estrella","c":"especias","i":"img/anis-estrella.webp"},{"n":"Clavo de olor","c":"especias","i":"img/clavo-de-olor.webp"},{"n":"Pimienta de olor","c":"especias","i":"img/pimienta-de-olor.webp"},{"n":"Pimienta negra","c":"especias","i":"img/pimienta-negra.webp"},{"n":"Orégano","c":"especias","i":"img/oregano.webp"},{"n":"Canela ceylán","c":"especias","i":"img/canela-ceylan.webp"},{"n":"Canela china / casia","c":"especias","i":"img/canela-china-casia.webp"},{"n":"Comino entero","c":"especias","i":"img/comino-entero.webp"},{"n":"Té negro","c":"especias","i":"img/te-negro.webp"},{"n":"Romero entero","c":"especias","i":"img/romero-entero.webp"},{"n":"Tomillo entero","c":"especias","i":"img/tomillo-entero.webp"},{"n":"Laurel español","c":"especias","i":"img/laurel-espanol.webp"},{"n":"Laurel nacional","c":"especias","i":"img/laurel-nacional.webp"},{"n":"Hongo","c":"especias","i":"img/hongo.webp"},{"n":"Flor de jamaica","c":"especias","i":"img/flor-de-jamaica.webp"},{"n":"Cáscara de cacao","c":"especias","i":"img/cascara-de-cacao.webp"},{"n":"Ají panca","c":"especias","i":"img/aji-panca.webp"},{"n":"Ají paprika","c":"especias","i":"img/aji-paprika.webp"},{"n":"Ají amarillo","c":"especias","i":"img/aji-amarillo.webp"},{"n":"Comino","c":"condimentos","i":"img/comino.webp"},{"n":"Pimienta picante","c":"condimentos","i":"img/pimienta-picante.webp"},{"n":"Romero","c":"condimentos","i":"img/romero.webp"},{"n":"Tomillo","c":"condimentos","i":"img/tomillo.webp"},{"n":"Orégano molido","c":"condimentos","i":"img/oregano-2.webp"},{"n":"Kion","c":"condimentos","i":"img/kion.webp"},{"n":"Ajo","c":"condimentos","i":"img/ajo.webp"},{"n":"Cebolla","c":"condimentos","i":"img/cebolla.webp"},{"n":"Cúrcuma","c":"condimentos","i":"img/curcuma.webp"},{"n":"Palillo","c":"condimentos","i":"img/palillo.webp"},{"n":"Pimentón","c":"condimentos","i":"img/pimenton.webp"},{"n":"Achote","c":"condimentos","i":"img/achote.webp"},{"n":"Panca","c":"condimentos","i":"img/panca.webp"},{"n":"Paprika","c":"condimentos","i":"img/paprika.webp"},{"n":"Rocoto","c":"condimentos","i":"img/rocoto.webp"},{"n":"Ají amarillo molido","c":"condimentos","i":"img/aji-amarillo-2.webp"},{"n":"Cacao molido","c":"otros","i":"img/cacao-molido.webp"},{"n":"Canela molida","c":"otros","i":"img/canela-molida.webp"},{"n":"Chía molida","c":"otros","i":"img/chia-molida.webp"},{"n":"Linaza molida","c":"otros","i":"img/linaza-molida.webp"},{"n":"Ajonjolí molido","c":"otros","i":"img/ajonjoli-molido.webp"},{"n":"Alpiste molido","c":"otros","i":"img/alpiste-molido.webp"},{"n":"Api","c":"otros","i":"img/api.webp"},{"n":"7 cereales","c":"otros","i":"img/7-cereales.webp"},{"n":"Haba molida","c":"otros","i":"img/haba-molida.webp"},{"n":"Crema de habas","c":"otros","i":"img/crema-de-habas.webp"},{"n":"Maca","c":"otros","i":"img/maca.webp"},{"n":"Maca negra","c":"otros","i":"img/maca-negra.webp"},{"n":"Kiwicha molida","c":"otros","i":"img/kiwicha-molida.webp"},{"n":"Hojuela de kiwicha","c":"otros","i":"img/hojuela-de-kiwicha.webp"},{"n":"Kiwicha","c":"otros","i":"img/kiwicha.webp"},{"n":"Cañihua","c":"otros","i":"img/canihua.webp"},{"n":"Cañihua molida","c":"otros","i":"img/canihua-molida.webp"},{"n":"Mashka","c":"otros","i":"img/mashka.webp"},{"n":"Quinua","c":"otros","i":"img/quinua.webp"},{"n":"Quinua molida","c":"otros","i":"img/quinua-molida.webp"},{"n":"Hojuela de quinua","c":"otros","i":"img/hojuela-de-quinua.webp"},{"n":"Algarrobina molida","c":"otros","i":"img/algarrobina-molida.webp"},{"n":"Chochoca","c":"otros","i":"img/chochoca.webp"},{"n":"Chochoca molida","c":"otros","i":"img/chochoca-molida.webp"},{"n":"Harina de chuño","c":"otros","i":"img/harina-de-chuno.webp"},{"n":"Güiñapo negro","c":"otros","i":"img/guinapo-negro.webp"},{"n":"Wiñapo blanco","c":"otros","i":"img/winapo-blanco.webp"},{"n":"Soya","c":"otros","i":"img/soya.webp"},{"n":"Leche de soya","c":"otros","i":"img/leche-de-soya.webp"},{"n":"Harina","c":"otros","i":"img/harina.webp"},{"n":"Mandioca","c":"otros","i":"img/mandioca.webp"},{"n":"Maicena","c":"otros","i":"img/maicena.webp"},{"n":"Ajinomoto","c":"otros","i":"img/ajinomoto.webp"},{"n":"Bicarbonato","c":"otros","i":"img/bicarbonato.webp"},{"n":"Colapiz importado","c":"otros","i":"img/colapiz-importado.webp"},{"n":"Colapiz nacional","c":"otros","i":"img/colapiz-nacional.webp"},{"n":"Gelatina","c":"otros","i":"img/gelatina.webp"},{"n":"Polvo de hornear","c":"otros","i":"img/polvo-de-hornear.webp"},{"n":"Levadura","c":"otros","i":"img/levadura.webp"},{"n":"Azúcar impalpable","c":"otros","i":"img/azucar-impalpable.webp"},{"n":"Lentejon","c":"menestras","i":"img/lentejon.webp"},{"n":"Lenteja bb","c":"menestras","i":"img/lenteja-bb.webp"},{"n":"Frejol canario","c":"menestras","i":"img/frejol-canario.webp"},{"n":"Garbanzo","c":"menestras","i":"img/garbanzo.webp"},{"n":"Pallar","c":"menestras","i":"img/pallar.webp"},{"n":"Arveja partida","c":"menestras","i":"img/arveja-partida.webp"},{"n":"Trigo","c":"menestras","i":"img/trigo.webp"},{"n":"Morón","c":"menestras","i":"img/moron.webp"},{"n":"Chaquepa de trigo","c":"menestras","i":"img/chaquepa-de-trigo.webp"},{"n":"Chaquepa de morón","c":"menestras","i":"img/chaquepa-de-moron.webp"},{"n":"Blanco Santo Tomás","c":"maices","i":"img/blanco-santo-tomas.webp"},{"n":"Punta roja Santo Tomás","c":"maices","i":"img/punta-roja-santo-tomas.webp"},{"n":"Cabanita","c":"maices","i":"img/cabanita.webp"},{"n":"Chulpi","c":"maices","i":"img/chulpi.webp"},{"n":"Estaquillado","c":"maices","i":"img/estaquillado.webp"},{"n":"Plomo","c":"maices","i":"img/plomo.webp"},{"n":"Cusqueño","c":"maices","i":"img/cusqueno.webp"},{"n":"Cusqueño mote","c":"maices","i":"img/cusqueno-mote.webp"},{"n":"Wacso","c":"maices","i":"img/wacso.webp"},{"n":"Maíz morado","c":"maices","i":"img/maiz-morado.webp"}];
+  var WA_ICON='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4C18.600 23.700 24 18.400 24 11.800c0-3.200-1.200-6.100-3.500-8.300ZM12 21.600c-1.800 0-3.500-.5-5-1.400l-.4-.2-3.800 1 1-3.700-.2-.4a9.700 9.700 0 0 1-1.500-5.100c0-5.400 4.400-9.800 9.900-9.800 2.600 0 5.100 1 6.900 2.900a9.700 9.700 0 0 1 2.900 6.900c0 5.400-4.400 9.800-9.800 9.800Zm5.400-7.300c-.3-.1-1.700-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.100c-.2.200-.3.200-.6.100-1.700-.8-2.800-1.500-3.900-3.400-.3-.5.300-.5.800-1.600.1-.2 0-.4 0-.5l-.9-2.100c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.400s1 2.800 1.200 3c.1.200 2.100 3.200 5.100 4.500 1.900.8 2.600.9 3.600.7.600-.1 1.700-.7 2-1.400.2-.7.200-1.300.2-1.400-.1-.1-.3-.2-.6-.3Z"/></svg>';
+  function wa(msg){return 'https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg);}
+  function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function norm(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}
+
+  // generic WhatsApp links
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.href=wa(a.getAttribute('data-wa'));});
+  document.querySelectorAll('.cta-row .btn-wa svg').forEach(function(s){s.outerHTML=WA_ICON;});
+  document.getElementById('count').textContent=DATA.length;
+
+  var state={cat:'all',q:''};
+  var chips=document.getElementById('chips');
+  var list=document.getElementById('list');
+  var input=document.getElementById('q');
+
+  function counts(){var c={all:DATA.length};CATS.forEach(function(k){c[k.id]=DATA.filter(function(p){return p.c===k.id;}).length;});return c;}
+  var C=counts();
+  function drawChips(){
+    var items=[{id:'all',t:'Todos'}].concat(CATS);
+    chips.innerHTML=items.map(function(k){
+      return '<button class="chip" type="button" data-c="'+k.id+'" aria-pressed="'+(state.cat===k.id)+'">'+esc(k.t)+'<small>'+C[k.id]+'</small></button>';
+    }).join('');
+  }
+  function card(p){
+    return '<article class="card" data-n="'+esc(p.n)+'"><div class="ph"><img src="'+p.i+'" alt="'+esc(p.n)+'" width="300" height="300" loading="lazy" decoding="async"></div>'+
+      '<div class="bd"><h4>'+esc(p.n)+'</h4><div class="act">'+actHTML(p)+'</div></div></article>';
+  }
+  function draw(){
+    var q=norm(state.q.trim());
+    var html='',total=0;
+    CATS.forEach(function(k){
+      if(state.cat!=='all'&&state.cat!==k.id)return;
+      var items=DATA.filter(function(p){return p.c===k.id&&(!q||norm(p.n).indexOf(q)>-1);});
+      if(!items.length)return;
+      total+=items.length;
+      html+='<section class="group" id="g-'+k.id+'"><h3>'+esc(k.t)+'<span>'+items.length+' productos</span></h3><div class="grid">'+items.map(card).join('')+'</div></section>';
+    });
+    if(!total){
+      var m='Hola YAPA, estoy buscando: '+(state.q.trim()||'un producto')+'.';
+      html='<div class="empty"><p>No encontramos “'+esc(state.q.trim())+'” en el catálogo.</p><a class="btn btn-wa" href="'+wa(m)+'" target="_blank" rel="noopener">'+WA_ICON+'Consultar por WhatsApp</a></div>';
+    }
+    list.innerHTML=html;
+  }
+  chips.addEventListener('click',function(e){
+    var b=e.target.closest('.chip');if(!b)return;
+    state.cat=b.getAttribute('data-c');drawChips();draw();
+  });
+  input.addEventListener('input',function(){state.q=input.value;draw();});
+
+  // copy number
+  var copy=document.getElementById('copy');
+  copy.addEventListener('click',function(){
+    var t='960127666';
+    function done(){copy.textContent='Número copiado';setTimeout(function(){copy.textContent='Copiar número';},2000);}
+    function sel(){var r=document.createRange();r.selectNodeContents(document.getElementById('phone'));var s=getSelection();s.removeAllRanges();s.addRange(r);copy.textContent='Número seleccionado';}
+    try{navigator.clipboard.writeText(t).then(done,sel);}catch(err){sel();}
+  });
+
+  // ---------- carrito de cotización ----------
+  var PLUS='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
+  function fmt(q){return String(q).replace('.',',');}
+  var UNITS=[
+    {id:'saco',t:'Sacos',step:1,min:1,m:function(q){return fmt(q)+(q===1?' saco':' sacos');}},
+    {id:'caja',t:'Cajas',step:1,min:1,m:function(q){return fmt(q)+(q===1?' caja':' cajas');}},
+    {id:'kg',t:'Kg',step:0.5,min:0.5,m:function(q){return fmt(q)+' kg';}},
+    {id:'g',t:'Gramos',step:50,min:50,m:function(q){return fmt(q)+' g';}}
+  ];
+  function norm(u,v){v=Number(v);if(!isFinite(v))return 0;return u==='kg'?Math.round(v*100)/100:Math.floor(v);}
+  var UBY={};UNITS.forEach(function(u){UBY[u.id]=u;});
+  var BYN={};DATA.forEach(function(p){BYN[p.n]=p;});
+  var KEY='yapa-cart-v1';
+  var cart=[],cName='',cNote='',lastFocus=null;
+  function $(id){return document.getElementById(id);}
+  function find(n){for(var i=0;i<cart.length;i++){if(cart[i].n===n)return i;}return -1;}
+  function qtyText(it){return UBY[it.u].m(it.q);}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify({c:cart,name:cName,note:cNote}));}catch(e){}}
+  function load(){
+    try{
+      var d=JSON.parse(localStorage.getItem(KEY)||'null');
+      if(!d)return;
+      cName=typeof d.name==='string'?d.name:'';
+      cNote=typeof d.note==='string'?d.note:'';
+      (d.c||[]).forEach(function(it){
+        if(!it||!BYN[it.n]||find(it.n)>=0)return;
+        var q=Number(it.q),u=it.u;
+        if(u==='medio'){u='g';q=q*500;}else if(u==='cuarto'){u='g';q=q*250;}
+        if(!UBY[u])return;
+        q=norm(u,q);
+        if(q>=UBY[u].min)cart.push({n:it.n,q:q,u:u});
+      });
+    }catch(e){}
+  }
+  function actHTML(p){
+    var i=find(p.n),it=i<0?{q:0,u:'kg'}:cart[i],u=UBY[it.u],n=esc(p.n);
+    return '<div class="qrow'+(i>=0?' in':'')+'">'+
+      '<input class="cq" type="number" inputmode="decimal" min="'+(i<0?0:u.min)+'" step="'+u.step+'" value="'+it.q+'" aria-label="Cantidad de '+n+'">'+
+      '<select class="cu" aria-label="Medida de '+n+'">'+UNITS.map(function(x){return '<option value="'+x.id+'"'+(x.id===it.u?' selected':'')+'>'+x.t+'</option>';}).join('')+'</select></div>'+
+      (i<0?'<span class="qh" hidden>Escribe cuánto necesitas</span><button class="btn btn-primary btn-sm" type="button" data-act="add" aria-label="Agregar '+n+' al carrito">'+PLUS+'Agregar</button>'
+          :'<button class="btn btn-ghost btn-sm" type="button" data-act="rm" aria-label="Quitar '+n+' del carrito">✓ Agregado · Quitar</button>');
+  }
+  function refreshCard(n){
+    var cards=list.querySelectorAll('.card');
+    for(var i=0;i<cards.length;i++){
+      if(cards[i].getAttribute('data-n')===n){cards[i].querySelector('.act').innerHTML=actHTML(BYN[n]);break;}
+    }
+  }
+  function buildMsg(){
+    var L=['Hola Grupo YAPA, quisiera cotizar estos productos:',''];
+    cart.forEach(function(it,k){L.push((k+1)+'. '+it.n+' — '+qtyText(it));});
+    L.push('');
+    if(cName.trim())L.push('Nombre: '+cName.trim());
+    if(cNote.trim())L.push('Comentarios: '+cNote.trim());
+    L.push('Total: '+cart.length+(cart.length===1?' producto':' productos'));
+    return L.join('\n');
+  }
+  function updateBadge(){
+    var n=cart.length;
+    document.querySelectorAll('.badge').forEach(function(b){b.textContent=n;b.hidden=n===0;});
+  }
+  function updateFoot(){
+    var has=cart.length>0;
+    $('cartFoot').hidden=!has;
+    if(!has)return;
+    var msg=buildMsg();
+    $('sendWa').href=wa(msg);
+    $('longHint').hidden=encodeURIComponent(msg).length<3500;
+    $('sum').textContent=cart.length+(cart.length===1?' producto en tu cotización':' productos en tu cotización');
+  }
+  function lineHTML(it){
+    var p=BYN[it.n],u=UBY[it.u];
+    return '<div class="line" data-n="'+esc(it.n)+'"><div class="th"><img src="'+p.i+'" alt="" width="52" height="52" loading="lazy"></div>'+
+      '<div class="nm">'+esc(it.n)+'</div>'+
+      '<button class="rm" type="button" data-a="rm" aria-label="Quitar '+esc(it.n)+' del carrito">Quitar</button>'+
+      '<div class="ctl"><div class="qty"><button type="button" data-a="dec" aria-label="Menos">−</button>'+
+      '<input type="number" inputmode="decimal" min="'+u.min+'" step="'+u.step+'" value="'+it.q+'" data-a="q" aria-label="Cantidad de '+esc(it.n)+'">'+
+      '<button type="button" data-a="inc" aria-label="Más">+</button></div>'+
+      '<select class="unit" data-a="u" aria-label="Medida de '+esc(it.n)+'">'+UNITS.map(function(x){return '<option value="'+x.id+'"'+(x.id===it.u?' selected':'')+'>'+x.t+'</option>';}).join('')+'</select></div></div>';
+  }
+  function renderBody(){
+    var body=$('cartBody');
+    if(!cart.length){
+      body.innerHTML='<div class="emptycart"><p><b>Tu carrito está vacío</b></p><p>Agrega los productos que quieres cotizar y envíanos toda la lista en un solo mensaje.</p><a class="btn btn-primary" href="#catalogo" data-close="1">Ver catálogo</a></div>';
+    }else{
+      body.innerHTML=cart.map(lineHTML).join('');
+    }
+    updateFoot();
+  }
+  function syncLine(line,it){
+    var u=UBY[it.u],inp=line.querySelector('input');
+    inp.min=u.min;inp.step=u.step;inp.value=it.q;
+  }
+  function touch(n){save();updateBadge();updateFoot();if(n)refreshCard(n);}
+  function openCart(){
+    lastFocus=document.activeElement;
+    renderBody();
+    $('drawer').hidden=false;$('scrim').hidden=false;
+    document.documentElement.style.overflow='hidden';
+    $('cartClose').focus();
+  }
+  function closeCart(){
+    $('drawer').hidden=true;$('scrim').hidden=true;
+    document.documentElement.style.overflow='';
+    if(lastFocus&&lastFocus.focus){try{lastFocus.focus();}catch(e){}}
+  }
+  function bindCart(){
+    $('sendWa').innerHTML=WA_ICON+'Enviar cotización por WhatsApp';
+    $('cName').value=cName;$('cNote').value=cNote;
+    $('cartBtn').addEventListener('click',openCart);
+    $('cartFab').addEventListener('click',openCart);
+    $('cartClose').addEventListener('click',closeCart);
+    $('scrim').addEventListener('click',closeCart);
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('drawer').hidden)closeCart();});
+    $('cName').addEventListener('input',function(){cName=this.value;save();updateFoot();});
+    $('cNote').addEventListener('input',function(){cNote=this.value;save();updateFoot();});
+    $('cCopy').addEventListener('click',function(){
+      var b=this,t=buildMsg();
+      function back(s){b.textContent=s;setTimeout(function(){b.textContent='Copiar lista';},2000);}
+      try{navigator.clipboard.writeText(t).then(function(){back('Lista copiada');},function(){back('No se pudo copiar');});}catch(e){back('No se pudo copiar');}
+    });
+    $('cClear').addEventListener('click',function(){cart=[];save();updateBadge();renderBody();draw();});
+    // acciones en las tarjetas del catálogo
+    list.addEventListener('click',function(e){
+      var b=e.target.closest('[data-act]');if(!b)return;
+      var card=b.closest('.card'),n=card.getAttribute('data-n'),i=find(n),a=b.getAttribute('data-act');
+      if(a==='add'&&i<0){
+        var u=card.querySelector('.cu').value,q=norm(u,card.querySelector('.cq').value);
+        if(!UBY[u])return;
+        if(!(q>=UBY[u].min)){var h=card.querySelector('.qh'),ci=card.querySelector('.cq');if(h)h.hidden=false;ci.focus();ci.select();return;}
+        cart.push({n:n,q:q,u:u});
+      }else if(a==='rm'&&i>=0){cart.splice(i,1);}
+      touch(n);
+    });
+    list.addEventListener('input',function(e){
+      var t=e.target;if(!t.classList.contains('cq'))return;
+      var card=t.closest('.card'),n=card.getAttribute('data-n'),i=find(n);
+      var qh=card.querySelector('.qh');if(qh)qh.hidden=true;
+      if(i<0)return;
+      var q=norm(cart[i].u,t.value);
+      if(q>=UBY[cart[i].u].min){cart[i].q=q;save();updateBadge();updateFoot();}
+    });
+    list.addEventListener('change',function(e){
+      var t=e.target,card=t.closest('.card');if(!card)return;
+      var n=card.getAttribute('data-n'),i=find(n),inp=card.querySelector('.cq'),sel=card.querySelector('.cu');
+      if(t===sel){
+        var prev=i<0?'kg':cart[i].u,u=sel.value,q=norm(u,inp.value);
+        if(i<0&&!(q>0)){q=0;}
+        else if(u==='g'&&q<50)q=250;
+        else if(prev==='g'&&u!=='g'&&q>=50)q=1;
+        else if(q<UBY[u].min)q=UBY[u].min;
+        inp.min=i<0?0:UBY[u].min;inp.step=UBY[u].step;inp.value=q;
+        if(i>=0){cart[i].u=u;cart[i].q=q;save();updateBadge();updateFoot();}
+        else{inp.setAttribute('data-prev',u);}
+      }else if(t===inp){
+        var uu=sel.value,qq=norm(uu,inp.value);
+        if(i<0&&!(qq>0))qq=0;
+        else if(qq<UBY[uu].min)qq=UBY[uu].min;
+        inp.value=qq;
+        if(i>=0){cart[i].q=qq;save();updateBadge();updateFoot();}
+      }
+    });
+    // acciones dentro del carrito
+    var body=$('cartBody');
+    body.addEventListener('click',function(e){
+      var c=e.target.closest('[data-close]');
+      if(c){closeCart();return;}
+      var b=e.target.closest('[data-a]');if(!b)return;
+      var line=b.closest('.line');if(!line)return;
+      var n=line.getAttribute('data-n'),i=find(n);if(i<0)return;
+      var it=cart[i],u=UBY[it.u],a=b.getAttribute('data-a');
+      if(a==='rm'){cart.splice(i,1);touch(n);renderBody();return;}
+      if(a==='inc'){it.q=norm(it.u,it.q+u.step);}
+      else if(a==='dec'){if(it.q-u.step>=u.min)it.q=norm(it.u,it.q-u.step);}
+      else return;
+      syncLine(line,it);touch(n);
+    });
+    body.addEventListener('input',function(e){
+      var t=e.target;if(t.getAttribute('data-a')!=='q')return;
+      var line=t.closest('.line'),n=line.getAttribute('data-n'),i=find(n);if(i<0)return;
+      var v=norm(cart[i].u,t.value);
+      if(v>=UBY[cart[i].u].min){cart[i].q=v;touch(n);}
+    });
+    body.addEventListener('change',function(e){
+      var t=e.target,a=t.getAttribute('data-a');if(!a)return;
+      var line=t.closest('.line'),n=line.getAttribute('data-n'),i=find(n);if(i<0)return;
+      var it=cart[i];
+      if(a==='u'){
+        var prev=it.u;it.u=t.value;
+        if(it.u==='g'&&it.q<50){it.q=250;}
+        else if(prev==='g'&&it.u!=='g'&&it.q>=50){it.q=1;}
+        else if(it.q<UBY[it.u].min){it.q=UBY[it.u].min;}
+        syncLine(line,it);touch(n);
+      }else if(a==='q'){
+        syncLine(line,it);
+      }
+    });
+    updateBadge();updateFoot();
+  }
+  load();
+  drawChips();draw();
+  bindCart();
+})();
+</script>
+
+</body></html>
